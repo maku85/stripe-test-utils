@@ -1,0 +1,5 @@
+# pnpm 11 fails install on unreviewed dependency build scripts. None is needed here: esbuild and
+# unrs-resolver ship prebuilt binaries as optional platform packages, so their scripts stay off.
+allowBuilds:
+  esbuild: false
+  unrs-resolver: false
