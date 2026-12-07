@@ -1,0 +1,2444 @@
+[
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683516,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 0,
+    "attempted": false,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": 1799621066,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": null,
+    "ending_balance": null,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": null,
+    "id": "in_000000000064",
+    "invoice_pdf": null,
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1799365466,
+    "number": null,
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "draft",
+    "status_transitions": {
+     "finalized_at": null,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": null
+   }
+  },
+  "id": "evt_000000000068",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.created"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683516,
+  "data": {
+   "object": {
+    "application": null,
+    "application_fee_percent": null,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null
+    },
+    "billing_cycle_anchor": 1796683466,
+    "billing_cycle_anchor_config": null,
+    "billing_mode": {
+     "flexible": {
+      "proration_discounts": "included"
+     },
+     "type": "flexible",
+     "updated_at": 1796683466
+    },
+    "billing_schedules": [],
+    "billing_thresholds": null,
+    "cancel_at": null,
+    "cancel_at_period_end": false,
+    "canceled_at": null,
+    "cancellation_details": {
+     "comment": null,
+     "feedback": null,
+     "feedback_option": null,
+     "reason": null
+    },
+    "collection_method": "charge_000000000010",
+    "created": 1796683466,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "days_until_due": null,
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "ended_at": null,
+    "id": "sub_000000000066",
+    "invoice_settings": {
+     "account_tax_ids": null,
+     "custom_fields": null,
+     "description": null,
+     "footer": null,
+     "issuer": {
+      "type": "self"
+     }
+    },
+    "items": {
+     "data": [
+      {
+       "billing_thresholds": null,
+       "created": 1796683466,
+       "current_period_end": 1802040266,
+       "current_period_start": 1799361866,
+       "current_trial": null,
+       "discounts": [],
+       "id": "si_000000000067",
+       "metadata": {},
+       "object": "subscription_item",
+       "plan": {
+        "active": true,
+        "amount": 1000,
+        "amount_decimal": "1000",
+        "billing_scheme": "per_unit",
+        "created": 1796683467,
+        "currency": "usd",
+        "id": "price_000000000015",
+        "interval": "month",
+        "interval_count": 1,
+        "livemode": false,
+        "metadata": {},
+        "meter": null,
+        "nickname": null,
+        "object": "plan",
+        "product": "prod_000000000016",
+        "tiers_mode": null,
+        "transform_usage": null,
+        "trial_period_days": null,
+        "usage_type": "licensed"
+       },
+       "price": {
+        "active": true,
+        "billing_scheme": "per_unit",
+        "created": 1796683467,
+        "currency": "usd",
+        "custom_unit_amount": null,
+        "id": "price_000000000015",
+        "livemode": false,
+        "lookup_key": null,
+        "metadata": {},
+        "nickname": null,
+        "object": "price",
+        "product": "prod_000000000016",
+        "recurring": {
+         "interval": "month",
+         "interval_count": 1,
+         "meter": null,
+         "trial_period_days": null,
+         "usage_type": "licensed"
+        },
+        "tax_behavior": "unspecified",
+        "tiers_mode": null,
+        "transform_quantity": null,
+        "type": "recurring",
+        "unit_amount": 1000,
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "subscription": "sub_000000000066",
+       "tax_rates": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/subscription_items?subscription=sub_000000000066"
+    },
+    "latest_invoice": "in_000000000064",
+    "livemode": false,
+    "managed_payments": {
+     "enabled": false
+    },
+    "metadata": {},
+    "next_pending_invoice_item_invoice": null,
+    "object": "subscription",
+    "on_behalf_of": null,
+    "pause_collection": null,
+    "payment_settings": {
+     "payment_method_options": null,
+     "payment_method_types": null,
+     "save_default_payment_method": "off"
+    },
+    "pending_invoice_item_interval": null,
+    "pending_setup_intent": null,
+    "pending_update": null,
+    "plan": {
+     "active": true,
+     "amount": 1000,
+     "amount_decimal": "1000",
+     "billing_scheme": "per_unit",
+     "created": 1796683467,
+     "currency": "usd",
+     "id": "price_000000000015",
+     "interval": "month",
+     "interval_count": 1,
+     "livemode": false,
+     "metadata": {},
+     "meter": null,
+     "nickname": null,
+     "object": "plan",
+     "product": "prod_000000000016",
+     "tiers_mode": null,
+     "transform_usage": null,
+     "trial_period_days": null,
+     "usage_type": "licensed"
+    },
+    "quantity": 1,
+    "schedule": null,
+    "start_date": 1796683466,
+    "status": "active",
+    "test_clock": "clock_000000000005",
+    "transfer_data": null,
+    "trial_end": null,
+    "trial_settings": {
+     "end_behavior": {
+      "billing_cycle_anchor": "now",
+      "missing_payment_method": "create_invoice"
+     }
+    },
+    "trial_start": null
+   },
+   "previous_attributes": {
+    "items": {
+     "data": [
+      {
+       "billing_thresholds": null,
+       "created": 1796683466,
+       "current_period_end": 1799361866,
+       "current_period_start": 1796683466,
+       "current_trial": null,
+       "discounts": [],
+       "id": "si_000000000067",
+       "metadata": {},
+       "object": "subscription_item",
+       "plan": {
+        "active": true,
+        "amount": 1000,
+        "amount_decimal": "1000",
+        "billing_scheme": "per_unit",
+        "created": 1796683467,
+        "currency": "usd",
+        "id": "price_000000000015",
+        "interval": "month",
+        "interval_count": 1,
+        "livemode": false,
+        "metadata": {},
+        "meter": null,
+        "nickname": null,
+        "object": "plan",
+        "product": "prod_000000000016",
+        "tiers_mode": null,
+        "transform_usage": null,
+        "trial_period_days": null,
+        "usage_type": "licensed"
+       },
+       "price": {
+        "active": true,
+        "billing_scheme": "per_unit",
+        "created": 1796683467,
+        "currency": "usd",
+        "custom_unit_amount": null,
+        "id": "price_000000000015",
+        "livemode": false,
+        "lookup_key": null,
+        "metadata": {},
+        "nickname": null,
+        "object": "price",
+        "product": "prod_000000000016",
+        "recurring": {
+         "interval": "month",
+         "interval_count": 1,
+         "meter": null,
+         "trial_period_days": null,
+         "usage_type": "licensed"
+        },
+        "tax_behavior": "unspecified",
+        "tiers_mode": null,
+        "transform_quantity": null,
+        "type": "recurring",
+        "unit_amount": 1000,
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "subscription": "sub_000000000066",
+       "tax_rates": []
+      }
+     ]
+    },
+    "latest_invoice": "in_000000000069"
+   }
+  },
+  "id": "evt_000000000070",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "customer.subscription.updated"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683525,
+  "data": {
+   "object": {
+    "amount": 1000,
+    "amount_captured": 0,
+    "amount_refunded": 0,
+    "application": null,
+    "application_fee": null,
+    "application_fee_amount": null,
+    "balance_transaction": null,
+    "billing_details": {
+     "address": {
+      "city": null,
+      "country": null,
+      "line1": null,
+      "line2": null,
+      "postal_code": null,
+      "state": null
+     },
+     "email": null,
+     "name": null,
+     "phone": null,
+     "tax_id": null
+    },
+    "calculated_statement_descriptor": "PEACH DOME",
+    "captured": false,
+    "created": 1796683525,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "description": "Subscription update",
+    "destination": null,
+    "dispute": null,
+    "disputed": false,
+    "failure_balance_transaction": null,
+    "failure_code": "card_declined",
+    "failure_message": "Your card was declined.",
+    "fraud_details": {},
+    "id": "ch_000000000071",
+    "livemode": false,
+    "metadata": {},
+    "object": "charge",
+    "on_behalf_of": null,
+    "order": null,
+    "outcome": {
+     "advice_code": "try_again_later",
+     "network_advice_code": null,
+     "network_decline_code": "01",
+     "network_status": "declined_by_network",
+     "reason": "generic_decline",
+     "risk_level": "normal",
+     "risk_score": 39,
+     "seller_message": "The bank did not return any further details with this decline.",
+     "type": "issuer_declined"
+    },
+    "paid": false,
+    "payment_intent": "pi_000000000072",
+    "payment_method": "pm_000000000073",
+    "payment_method_details": {
+     "card": {
+      "amount_authorized": null,
+      "authorization_code": "383761",
+      "brand": "visa",
+      "checks": {
+       "address_line1_check": null,
+       "address_postal_code_check": null,
+       "cvc_check": "pass"
+      },
+      "country": "US",
+      "electronic_commerce_indicator": "07",
+      "exp_month": 12,
+      "exp_year": 2027,
+      "extended_authorization": {
+       "status": "disabled"
+      },
+      "fingerprint": "redacted",
+      "funding": "credit",
+      "incremental_authorization": {
+       "status": "unavailable"
+      },
+      "installments": null,
+      "last4": "0341",
+      "mandate": null,
+      "multicapture": {
+       "status": "unavailable"
+      },
+      "network": "visa",
+      "network_token": {
+       "used": false
+      },
+      "network_transaction_id": "115115651047810",
+      "overcapture": {
+       "maximum_amount_capturable": 1000,
+       "status": "unavailable"
+      },
+      "regulated_status": "unregulated",
+      "stored_credential_usage": "recurring",
+      "three_d_secure": null,
+      "transaction_link_id": null,
+      "wallet": null
+     },
+     "type": "card"
+    },
+    "radar_options": {},
+    "receipt_email": null,
+    "receipt_number": null,
+    "receipt_url": null,
+    "refunded": false,
+    "review": null,
+    "shipping": null,
+    "source": null,
+    "source_transfer": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "failed",
+    "transfer_data": null,
+    "transfer_group": null
+   }
+  },
+  "id": "evt_000000000074",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": "redacted"
+  },
+  "type": "charge.failed"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683525,
+  "data": {
+   "object": {
+    "allowed_payment_method_types": [
+     "blik",
+     "card",
+     "link"
+    ],
+    "amount": 1000,
+    "amount_capturable": 0,
+    "amount_details": {
+     "tip": {}
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "automatic",
+    "client_secret": "redacted_secret",
+    "confirmation_method": "automatic",
+    "created": 1796683524,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "description": "Subscription update",
+    "excluded_payment_method_types": null,
+    "id": "pi_000000000072",
+    "last_payment_error": {
+     "advice_code": "try_again_later",
+     "charge": "ch_000000000071",
+     "code": "card_declined",
+     "decline_code": "generic_decline",
+     "doc_url": "https://redacted.invalid/",
+     "message": "Your card was declined.",
+     "network_decline_code": "01",
+     "payment_method": {
+      "allow_redisplay": "unspecified",
+      "billing_details": {
+       "address": {
+        "city": null,
+        "country": null,
+        "line1": null,
+        "line2": null,
+        "postal_code": null,
+        "state": null
+       },
+       "email": null,
+       "name": null,
+       "phone": null,
+       "tax_id": null
+      },
+      "card": {
+       "brand": "visa",
+       "checks": {
+        "address_line1_check": null,
+        "address_postal_code_check": null,
+        "cvc_check": "pass"
+       },
+       "country": "US",
+       "display_brand": "visa",
+       "exp_month": 12,
+       "exp_year": 2027,
+       "fingerprint": "redacted",
+       "funding": "credit",
+       "generated_from": null,
+       "last4": "0341",
+       "networks": {
+        "available": [
+         "visa"
+        ],
+        "preferred": null
+       },
+       "regulated_status": "unregulated",
+       "three_d_secure_usage": {
+        "supported": true
+       },
+       "wallet": null
+      },
+      "created": 1796683483,
+      "customer": "cus_000000000063",
+      "customer_account": null,
+      "id": "pm_000000000073",
+      "livemode": false,
+      "metadata": {},
+      "object": "payment_method",
+      "shared_payment_granted_token": null,
+      "type": "card"
+     },
+     "payment_method_type": "card",
+     "type": "card_error"
+    },
+    "latest_charge": "ch_000000000071",
+    "livemode": false,
+    "managed_payments": {
+     "enabled": false
+    },
+    "metadata": {},
+    "next_action": null,
+    "object": "payment_intent",
+    "on_behalf_of": null,
+    "payment_details": {
+     "customer_reference": null,
+     "order_reference": "in_000000000064"
+    },
+    "payment_method": null,
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+     "blik": {},
+     "card": {
+      "installments": null,
+      "mandate_options": null,
+      "network": null,
+      "request_three_d_secure": "automatic",
+      "stored_credential_usage": "recurring"
+     },
+     "link": {
+      "persistent_token": null
+     }
+    },
+    "payment_method_types": [
+     "card",
+     "link"
+    ],
+    "payment_record": null,
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shared_payment_granted_token": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "requires_payment_method",
+    "transfer_data": null,
+    "transfer_group": null
+   }
+  },
+  "id": "evt_000000000075",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": "redacted"
+  },
+  "type": "payment_intent.payment_failed"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683526,
+  "data": {
+   "object": {
+    "allowed_payment_method_types": [
+     "blik",
+     "card",
+     "link"
+    ],
+    "amount": 1000,
+    "amount_capturable": 0,
+    "amount_details": {
+     "tip": {}
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "automatic",
+    "client_secret": "redacted_secret",
+    "confirmation_method": "automatic",
+    "created": 1796683524,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "description": "Subscription update",
+    "excluded_payment_method_types": null,
+    "id": "pi_000000000072",
+    "last_payment_error": null,
+    "latest_charge": null,
+    "livemode": false,
+    "managed_payments": {
+     "enabled": false
+    },
+    "metadata": {},
+    "next_action": null,
+    "object": "payment_intent",
+    "on_behalf_of": null,
+    "payment_method": null,
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+     "blik": {},
+     "card": {
+      "installments": null,
+      "mandate_options": null,
+      "network": null,
+      "request_three_d_secure": "automatic"
+     },
+     "link": {
+      "persistent_token": null
+     }
+    },
+    "payment_method_types": [
+     "card",
+     "link"
+    ],
+    "payment_record": null,
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shared_payment_granted_token": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "requires_payment_method",
+    "transfer_data": null,
+    "transfer_group": null
+   }
+  },
+  "id": "evt_000000000076",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "payment_intent.created"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683526,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 1,
+    "attempted": true,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": null,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   },
+   "previous_attributes": {
+    "attempt_count": 0,
+    "attempted": false,
+    "automatically_finalizes_at": 1799365466,
+    "effective_at": null,
+    "ending_balance": null,
+    "hosted_invoice_url": null,
+    "invoice_pdf": null,
+    "next_payment_attempt": 1799365466,
+    "number": null,
+    "status": "draft",
+    "status_transitions": {
+     "finalized_at": null
+    }
+   }
+  },
+  "id": "evt_000000000077",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.updated"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683526,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 0,
+    "attempted": false,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1799365466,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   }
+  },
+  "id": "evt_000000000078",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.finalized"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683526,
+  "data": {
+   "object": {
+    "application": null,
+    "application_fee_percent": null,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null
+    },
+    "billing_cycle_anchor": 1796683466,
+    "billing_cycle_anchor_config": null,
+    "billing_mode": {
+     "flexible": {
+      "proration_discounts": "included"
+     },
+     "type": "flexible",
+     "updated_at": 1796683466
+    },
+    "billing_schedules": [],
+    "billing_thresholds": null,
+    "cancel_at": null,
+    "cancel_at_period_end": false,
+    "canceled_at": null,
+    "cancellation_details": {
+     "comment": null,
+     "feedback": null,
+     "feedback_option": null,
+     "reason": null
+    },
+    "collection_method": "charge_000000000010",
+    "created": 1796683466,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "days_until_due": null,
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "ended_at": null,
+    "id": "sub_000000000066",
+    "invoice_settings": {
+     "account_tax_ids": null,
+     "custom_fields": null,
+     "description": null,
+     "footer": null,
+     "issuer": {
+      "type": "self"
+     }
+    },
+    "items": {
+     "data": [
+      {
+       "billing_thresholds": null,
+       "created": 1796683466,
+       "current_period_end": 1802040266,
+       "current_period_start": 1799361866,
+       "current_trial": null,
+       "discounts": [],
+       "id": "si_000000000067",
+       "metadata": {},
+       "object": "subscription_item",
+       "plan": {
+        "active": true,
+        "amount": 1000,
+        "amount_decimal": "1000",
+        "billing_scheme": "per_unit",
+        "created": 1796683467,
+        "currency": "usd",
+        "id": "price_000000000015",
+        "interval": "month",
+        "interval_count": 1,
+        "livemode": false,
+        "metadata": {},
+        "meter": null,
+        "nickname": null,
+        "object": "plan",
+        "product": "prod_000000000016",
+        "tiers_mode": null,
+        "transform_usage": null,
+        "trial_period_days": null,
+        "usage_type": "licensed"
+       },
+       "price": {
+        "active": true,
+        "billing_scheme": "per_unit",
+        "created": 1796683467,
+        "currency": "usd",
+        "custom_unit_amount": null,
+        "id": "price_000000000015",
+        "livemode": false,
+        "lookup_key": null,
+        "metadata": {},
+        "nickname": null,
+        "object": "price",
+        "product": "prod_000000000016",
+        "recurring": {
+         "interval": "month",
+         "interval_count": 1,
+         "meter": null,
+         "trial_period_days": null,
+         "usage_type": "licensed"
+        },
+        "tax_behavior": "unspecified",
+        "tiers_mode": null,
+        "transform_quantity": null,
+        "type": "recurring",
+        "unit_amount": 1000,
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "subscription": "sub_000000000066",
+       "tax_rates": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/subscription_items?subscription=sub_000000000066"
+    },
+    "latest_invoice": "in_000000000064",
+    "livemode": false,
+    "managed_payments": {
+     "enabled": false
+    },
+    "metadata": {},
+    "next_pending_invoice_item_invoice": null,
+    "object": "subscription",
+    "on_behalf_of": null,
+    "pause_collection": null,
+    "payment_settings": {
+     "payment_method_options": null,
+     "payment_method_types": null,
+     "save_default_payment_method": "off"
+    },
+    "pending_invoice_item_interval": null,
+    "pending_setup_intent": null,
+    "pending_update": null,
+    "plan": {
+     "active": true,
+     "amount": 1000,
+     "amount_decimal": "1000",
+     "billing_scheme": "per_unit",
+     "created": 1796683467,
+     "currency": "usd",
+     "id": "price_000000000015",
+     "interval": "month",
+     "interval_count": 1,
+     "livemode": false,
+     "metadata": {},
+     "meter": null,
+     "nickname": null,
+     "object": "plan",
+     "product": "prod_000000000016",
+     "tiers_mode": null,
+     "transform_usage": null,
+     "trial_period_days": null,
+     "usage_type": "licensed"
+    },
+    "quantity": 1,
+    "schedule": null,
+    "start_date": 1796683466,
+    "status": "past_due",
+    "test_clock": "clock_000000000005",
+    "transfer_data": null,
+    "trial_end": null,
+    "trial_settings": {
+     "end_behavior": {
+      "billing_cycle_anchor": "now",
+      "missing_payment_method": "create_invoice"
+     }
+    },
+    "trial_start": null
+   },
+   "previous_attributes": {
+    "status": "active"
+   }
+  },
+  "id": "evt_000000000079",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "customer.subscription.updated"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683527,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 1,
+    "attempted": true,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1799522036,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   },
+   "previous_attributes": {
+    "next_payment_attempt": null
+   }
+  },
+  "id": "evt_000000000080",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.updated"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683527,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 1,
+    "attempted": true,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1799522036,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   }
+  },
+  "id": "evt_000000000081",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.payment_failed"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683545,
+  "data": {
+   "object": {
+    "amount": 1000,
+    "amount_captured": 0,
+    "amount_refunded": 0,
+    "application": null,
+    "application_fee": null,
+    "application_fee_amount": null,
+    "balance_transaction": null,
+    "billing_details": {
+     "address": {
+      "city": null,
+      "country": null,
+      "line1": null,
+      "line2": null,
+      "postal_code": null,
+      "state": null
+     },
+     "email": null,
+     "name": null,
+     "phone": null,
+     "tax_id": null
+    },
+    "calculated_statement_descriptor": "PEACH DOME",
+    "captured": false,
+    "created": 1796683545,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "description": "Subscription update",
+    "destination": null,
+    "dispute": null,
+    "disputed": false,
+    "failure_balance_transaction": null,
+    "failure_code": "card_declined",
+    "failure_message": "Your card was declined.",
+    "fraud_details": {},
+    "id": "ch_000000000082",
+    "livemode": false,
+    "metadata": {},
+    "object": "charge",
+    "on_behalf_of": null,
+    "order": null,
+    "outcome": {
+     "advice_code": "try_again_later",
+     "network_advice_code": null,
+     "network_decline_code": "01",
+     "network_status": "declined_by_network",
+     "reason": "generic_decline",
+     "risk_level": "normal",
+     "risk_score": 29,
+     "seller_message": "The bank did not return any further details with this decline.",
+     "type": "issuer_declined"
+    },
+    "paid": false,
+    "payment_intent": "pi_000000000072",
+    "payment_method": "pm_000000000073",
+    "payment_method_details": {
+     "card": {
+      "amount_authorized": null,
+      "authorization_code": "081167",
+      "brand": "visa",
+      "checks": {
+       "address_line1_check": null,
+       "address_postal_code_check": null,
+       "cvc_check": null
+      },
+      "country": "US",
+      "electronic_commerce_indicator": "07",
+      "exp_month": 12,
+      "exp_year": 2027,
+      "extended_authorization": {
+       "status": "disabled"
+      },
+      "fingerprint": "redacted",
+      "funding": "credit",
+      "incremental_authorization": {
+       "status": "unavailable"
+      },
+      "installments": null,
+      "last4": "0341",
+      "mandate": null,
+      "multicapture": {
+       "status": "unavailable"
+      },
+      "network": "visa",
+      "network_token": {
+       "used": false
+      },
+      "network_transaction_id": "115115651047810",
+      "overcapture": {
+       "maximum_amount_capturable": 1000,
+       "status": "unavailable"
+      },
+      "regulated_status": "unregulated",
+      "stored_credential_usage": "recurring",
+      "three_d_secure": null,
+      "transaction_link_id": null,
+      "wallet": null
+     },
+     "type": "card"
+    },
+    "radar_options": {},
+    "receipt_email": null,
+    "receipt_number": null,
+    "receipt_url": null,
+    "refunded": false,
+    "review": null,
+    "shipping": null,
+    "source": null,
+    "source_transfer": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "failed",
+    "transfer_data": null,
+    "transfer_group": null
+   }
+  },
+  "id": "evt_000000000083",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": "redacted"
+  },
+  "type": "charge.failed"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683546,
+  "data": {
+   "object": {
+    "allowed_payment_method_types": [
+     "blik",
+     "card",
+     "link"
+    ],
+    "amount": 1000,
+    "amount_capturable": 0,
+    "amount_details": {
+     "tip": {}
+    },
+    "amount_received": 0,
+    "application": null,
+    "application_fee_amount": null,
+    "automatic_payment_methods": null,
+    "canceled_at": null,
+    "cancellation_reason": null,
+    "capture_method": "automatic",
+    "client_secret": "redacted_secret",
+    "confirmation_method": "automatic",
+    "created": 1796683524,
+    "currency": "usd",
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "description": "Subscription update",
+    "excluded_payment_method_types": null,
+    "id": "pi_000000000072",
+    "last_payment_error": {
+     "advice_code": "try_again_later",
+     "charge": "ch_000000000082",
+     "code": "card_declined",
+     "decline_code": "generic_decline",
+     "doc_url": "https://redacted.invalid/",
+     "message": "Your card was declined.",
+     "network_decline_code": "01",
+     "payment_method": {
+      "allow_redisplay": "unspecified",
+      "billing_details": {
+       "address": {
+        "city": null,
+        "country": null,
+        "line1": null,
+        "line2": null,
+        "postal_code": null,
+        "state": null
+       },
+       "email": null,
+       "name": null,
+       "phone": null,
+       "tax_id": null
+      },
+      "card": {
+       "brand": "visa",
+       "checks": {
+        "address_line1_check": null,
+        "address_postal_code_check": null,
+        "cvc_check": "pass"
+       },
+       "country": "US",
+       "display_brand": "visa",
+       "exp_month": 12,
+       "exp_year": 2027,
+       "fingerprint": "redacted",
+       "funding": "credit",
+       "generated_from": null,
+       "last4": "0341",
+       "networks": {
+        "available": [
+         "visa"
+        ],
+        "preferred": null
+       },
+       "regulated_status": "unregulated",
+       "three_d_secure_usage": {
+        "supported": true
+       },
+       "wallet": null
+      },
+      "created": 1796683483,
+      "customer": "cus_000000000063",
+      "customer_account": null,
+      "id": "pm_000000000073",
+      "livemode": false,
+      "metadata": {},
+      "object": "payment_method",
+      "shared_payment_granted_token": null,
+      "type": "card"
+     },
+     "payment_method_type": "card",
+     "type": "card_error"
+    },
+    "latest_charge": "ch_000000000082",
+    "livemode": false,
+    "managed_payments": {
+     "enabled": false
+    },
+    "metadata": {},
+    "next_action": null,
+    "object": "payment_intent",
+    "on_behalf_of": null,
+    "payment_details": {
+     "customer_reference": null,
+     "order_reference": "in_000000000064"
+    },
+    "payment_method": null,
+    "payment_method_configuration_details": null,
+    "payment_method_options": {
+     "blik": {},
+     "card": {
+      "installments": null,
+      "mandate_options": null,
+      "network": null,
+      "request_three_d_secure": "automatic",
+      "stored_credential_usage": "recurring"
+     },
+     "link": {
+      "persistent_token": null
+     }
+    },
+    "payment_method_types": [
+     "card",
+     "link"
+    ],
+    "payment_record": null,
+    "processing": null,
+    "receipt_email": null,
+    "review": null,
+    "setup_future_usage": null,
+    "shared_payment_granted_token": null,
+    "shipping": null,
+    "source": null,
+    "statement_descriptor": null,
+    "statement_descriptor_suffix": null,
+    "status": "requires_payment_method",
+    "transfer_data": null,
+    "transfer_group": null
+   }
+  },
+  "id": "evt_000000000084",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": "redacted"
+  },
+  "type": "payment_intent.payment_failed"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683548,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 2,
+    "attempted": true,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1799522036,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   },
+   "previous_attributes": {
+    "attempt_count": 1
+   }
+  },
+  "id": "evt_000000000085",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.updated"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683556,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 2,
+    "attempted": true,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1800210296,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   },
+   "previous_attributes": {
+    "next_payment_attempt": 1799522036
+   }
+  },
+  "id": "evt_000000000086",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.updated"
+ },
+ {
+  "api_version": "2026-11-18.endive",
+  "created": 1796683556,
+  "data": {
+   "object": {
+    "account_country": "LI",
+    "account_name": "Peach Dome",
+    "account_tax_ids": null,
+    "amount_due": 1000,
+    "amount_overpaid": 0,
+    "amount_paid": 0,
+    "amount_remaining": 1000,
+    "amount_shipping": 0,
+    "application": null,
+    "attempt_count": 2,
+    "attempted": true,
+    "auto_advance": true,
+    "automatic_tax": {
+     "disabled_reason": null,
+     "enabled": false,
+     "liability": null,
+     "provider": null,
+     "status": null
+    },
+    "automatically_finalizes_at": null,
+    "billing_reason": "subscription_cycle",
+    "collection_method": "charge_000000000010",
+    "created": 1799361866,
+    "currency": "usd",
+    "custom_fields": null,
+    "customer": "cus_000000000063",
+    "customer_account": null,
+    "customer_address": null,
+    "customer_email": "test@example.com",
+    "customer_name": null,
+    "customer_phone": null,
+    "customer_shipping": null,
+    "customer_tax_exempt": "none",
+    "customer_tax_ids": [],
+    "default_payment_method": null,
+    "default_source": null,
+    "default_tax_rates": [],
+    "description": null,
+    "discounts": [],
+    "due_date": null,
+    "effective_at": 1799365466,
+    "ending_balance": 0,
+    "footer": null,
+    "from_invoice": null,
+    "hosted_invoice_url": "https://redacted.invalid/",
+    "id": "in_000000000064",
+    "invoice_pdf": "https://redacted.invalid/",
+    "issuer": {
+     "type": "self"
+    },
+    "last_finalization_error": null,
+    "latest_revision": null,
+    "lines": {
+     "data": [
+      {
+       "amount": 1000,
+       "currency": "usd",
+       "description": "1 \u00d7 stu capture (at $10.00 / month)",
+       "discount_amounts": [],
+       "discountable": true,
+       "discounts": [],
+       "id": "il_000000000065",
+       "invoice": "in_000000000064",
+       "livemode": false,
+       "metadata": {},
+       "object": "line_item",
+       "parent": {
+        "invoice_item_details": null,
+        "subscription_item_details": {
+         "invoice_item": null,
+         "proration": false,
+         "proration_details": {
+          "credited_items": null
+         },
+         "subscription": "sub_000000000066",
+         "subscription_item": "si_000000000067"
+        },
+        "type": "subscription_item_details"
+       },
+       "period": {
+        "end": 1802040266,
+        "start": 1799361866
+       },
+       "pretax_credit_amounts": [],
+       "pricing": {
+        "price_details": {
+         "price": "price_000000000015",
+         "product": "prod_000000000016"
+        },
+        "type": "price_details",
+        "unit_amount_decimal": "1000"
+       },
+       "quantity": 1,
+       "quantity_decimal": "1",
+       "subtotal": 1000,
+       "taxes": []
+      }
+     ],
+     "has_more": false,
+     "object": "list",
+     "total_count": 1,
+     "url": "/v1/invoices/in_000000000064/lines"
+    },
+    "livemode": false,
+    "metadata": {},
+    "next_payment_attempt": 1800210296,
+    "number": "3UPHTFQO-0002",
+    "object": "invoice",
+    "on_behalf_of": null,
+    "parent": {
+     "quote_details": null,
+     "subscription_details": {
+      "metadata": {},
+      "subscription": "sub_000000000066"
+     },
+     "type": "subscription_details"
+    },
+    "payment_settings": {
+     "default_mandate": null,
+     "payment_method_options": null,
+     "payment_method_types": null
+    },
+    "period_end": 1799361866,
+    "period_start": 1796683466,
+    "post_payment_credit_notes_amount": 0,
+    "pre_payment_credit_notes_amount": 0,
+    "receipt_number": null,
+    "rendering": null,
+    "shipping_cost": null,
+    "shipping_details": null,
+    "starting_balance": 0,
+    "statement_descriptor": null,
+    "status": "open",
+    "status_transitions": {
+     "finalized_at": 1799365466,
+     "marked_uncollectible_at": null,
+     "paid_at": null,
+     "voided_at": null
+    },
+    "subtotal": 1000,
+    "subtotal_excluding_tax": 1000,
+    "test_clock": "clock_000000000005",
+    "total": 1000,
+    "total_discount_amounts": [],
+    "total_excluding_tax": 1000,
+    "total_pretax_credit_amounts": [],
+    "total_taxes": [],
+    "webhooks_delivered_at": 1799361866
+   }
+  },
+  "id": "evt_000000000087",
+  "livemode": false,
+  "object": "event",
+  "pending_webhooks": 2,
+  "request": {
+   "id": null,
+   "idempotency_key": null
+  },
+  "type": "invoice.payment_failed"
+ }
+]

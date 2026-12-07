@@ -27,7 +27,7 @@
     }
   },
   "files": {
-    "includes": ["**", "!**/dist", "!**/node_modules", "!**/coverage", "!**/scripts"]
+    "includes": ["**", "!**/dist", "!**/node_modules", "!**/coverage", "!**/scripts", "!**/test/fixtures"]
   },
   "overrides": [
     {

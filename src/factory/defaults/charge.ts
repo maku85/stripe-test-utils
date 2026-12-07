@@ -1,7 +1,6 @@
 import type Stripe from 'stripe';
 import type { IdRegistry } from '../id-registry.js';
-
-const CREATED = 1700000000;
+import { CREATED, eventBase } from './event-base.js';
 
 function chargeBase(ids: IdRegistry): Stripe.Charge {
   return {
@@ -26,6 +25,7 @@ function chargeBase(ids: IdRegistry): Stripe.Charge {
       email: 'test@example.com',
       name: 'Test User',
       phone: null,
+      tax_id: null,
     },
     calculated_statement_descriptor: null,
     captured: true,
@@ -38,7 +38,6 @@ function chargeBase(ids: IdRegistry): Stripe.Charge {
     failure_code: null,
     failure_message: null,
     fraud_details: {},
-    invoice: ids.get('invoice'),
     livemode: false,
     metadata: {},
     on_behalf_of: null,
@@ -46,14 +45,20 @@ function chargeBase(ids: IdRegistry): Stripe.Charge {
       network_status: 'approved_by_network',
       reason: null,
       risk_level: 'normal',
+      risk_score: 30,
       seller_message: 'Payment complete.',
       type: 'authorized',
-    } as unknown as Stripe.Charge.Outcome,
+      advice_code: null,
+      network_advice_code: null,
+      network_decline_code: null,
+    },
     paid: true,
     payment_intent: ids.get('payment_intent'),
     payment_method: ids.get('payment_method'),
     payment_method_details: {
       card: {
+        amount_authorized: 1000,
+        authorization_code: '123456',
         brand: 'visa',
         checks: { address_line1_check: null, address_postal_code_check: 'pass', cvc_check: 'pass' },
         country: 'US',
@@ -64,20 +69,22 @@ function chargeBase(ids: IdRegistry): Stripe.Charge {
         installments: null,
         last4: '4242',
         mandate: null,
-        moto: null,
         network: 'visa',
         network_token: { used: false },
+        electronic_commerce_indicator: '07',
+        network_transaction_id: 'test_network_txn',
+        transaction_link_id: null,
+        regulated_status: 'unregulated',
         three_d_secure: null,
         wallet: null,
-      } as unknown as Stripe.Charge.PaymentMethodDetails.Card,
+      },
       type: 'card',
-    } as unknown as Stripe.Charge.PaymentMethodDetails,
+    },
     radar_options: {},
     receipt_email: null,
     receipt_number: null,
     receipt_url: `https://pay.stripe.com/receipts/test/${ids.get('charge')}`,
     refunded: false,
-    refunds: null,
     review: null,
     shipping: null,
     source: null,
@@ -87,74 +94,41 @@ function chargeBase(ids: IdRegistry): Stripe.Charge {
     status: 'succeeded',
     transfer_data: null,
     transfer_group: null,
-  } as unknown as Stripe.Charge;
-}
-
-function eventBase(ids: IdRegistry, type: string, data: Stripe.Event.Data): Stripe.Event {
-  return {
-    id: ids.get('event'),
-    object: 'event',
-    api_version: '2026-04-22.dahlia',
-    created: CREATED,
-    data,
-    livemode: false,
-    pending_webhooks: 0,
-    request: { id: null, idempotency_key: null },
-    type,
-  } as unknown as Stripe.Event;
+  };
 }
 
 export const chargeDefaults: Record<string, (ids: IdRegistry) => Stripe.Event> = {
   'charge.succeeded': (ids) => eventBase(ids, 'charge.succeeded', { object: chargeBase(ids) }),
 
   'charge.failed': (ids) => {
-    const obj = {
+    const obj: Stripe.Charge = {
       ...chargeBase(ids),
       amount_captured: 0,
       captured: false,
       paid: false,
-      status: 'failed' as const,
+      status: 'failed',
       failure_code: 'card_declined',
       failure_message: 'Your card was declined.',
       outcome: {
         network_status: 'declined_by_network',
-        reason: 'card_declined',
+        reason: 'generic_decline',
         risk_level: 'normal',
+        risk_score: 63,
         seller_message: 'The bank did not return any further details with this decline.',
         type: 'issuer_declined',
-      } as unknown as Stripe.Charge.Outcome,
+        advice_code: 'try_again_later',
+        network_advice_code: null,
+        network_decline_code: '01',
+      },
     };
     return eventBase(ids, 'charge.failed', { object: obj });
   },
 
   'charge.refunded': (ids) => {
-    const obj = {
+    const obj: Stripe.Charge = {
       ...chargeBase(ids),
       amount_refunded: 1000,
       refunded: true,
-      refunds: {
-        object: 'list',
-        data: [
-          {
-            id: `re_test_${ids.get('charge').slice(3)}`,
-            object: 'refund',
-            amount: 1000,
-            balance_transaction: null,
-            charge: ids.get('charge'),
-            created: CREATED,
-            currency: 'usd',
-            metadata: {},
-            payment_intent: ids.get('payment_intent'),
-            reason: null,
-            receipt_number: null,
-            source_transfer_reversal: null,
-            status: 'succeeded',
-            transfer_reversal: null,
-          } as unknown as Stripe.Refund,
-        ],
-        has_more: false,
-        url: `/v1/charges/${ids.get('charge')}/refunds`,
-      } as unknown as Stripe.ApiList<Stripe.Refund>,
     };
     return eventBase(ids, 'charge.refunded', { object: obj });
   },
@@ -168,20 +142,54 @@ export const chargeDefaults: Record<string, (ids: IdRegistry) => Stripe.Event> =
       charge: ids.get('charge'),
       created: CREATED,
       currency: 'usd',
-      evidence: {} as unknown as Stripe.Dispute.Evidence,
+      enhanced_eligibility_types: [],
+      evidence: {
+        access_activity_log: null,
+        billing_address: null,
+        cancellation_policy: null,
+        cancellation_policy_disclosure: null,
+        cancellation_rebuttal: null,
+        customer_communication: null,
+        customer_email_address: null,
+        customer_name: null,
+        customer_purchase_ip: null,
+        customer_signature: null,
+        duplicate_charge_documentation: null,
+        duplicate_charge_explanation: null,
+        duplicate_charge_id: null,
+        product_description: null,
+        receipt: null,
+        refund_policy: null,
+        refund_policy_disclosure: null,
+        refund_refusal_explanation: null,
+        service_date: null,
+        service_documentation: null,
+        shipping_address: null,
+        shipping_carrier: null,
+        shipping_date: null,
+        shipping_documentation: null,
+        shipping_tracking_number: null,
+        uncategorized_file: null,
+        uncategorized_text: null,
+        appeal: null,
+        enhanced_evidence: {},
+      },
       evidence_details: {
+        enhanced_eligibility: {},
         due_by: CREATED + 7 * 24 * 60 * 60,
         has_evidence: false,
         past_due: false,
         submission_count: 0,
+        submission_method: 'not_submitted',
       },
+      intended_submission_method: null,
       is_charge_refundable: true,
       livemode: false,
       metadata: {},
       payment_intent: ids.get('payment_intent'),
       reason: 'fraudulent',
       status: 'needs_response',
-    } as unknown as Stripe.Dispute;
+    };
     return eventBase(ids, 'charge.dispute.created', { object: dispute });
   },
 };
