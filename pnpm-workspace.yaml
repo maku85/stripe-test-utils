@@ -1,4 +1,5 @@
 allowBuilds:
+  '@parcel/watcher': set this to true or false
   esbuild: set this to true or false
   unrs-resolver: set this to true or false
 # pnpm 11 fails install on dependency build scripts nobody has reviewed. None is needed here (esbuild,
@@ -6,3 +7,8 @@ allowBuilds:
 # scripts are skipped without failing the install: a new transitive dependency with a script must not
 # break CI. Scripts still never run unless listed under allowBuilds.
 strictDepBuilds: false
+
+# Security fixes for jest's transitive glob/minimatch, outside the ranges jest pins.
+overrides:
+  glob: ^14.0.6
+  minimatch: ^11.0.8
