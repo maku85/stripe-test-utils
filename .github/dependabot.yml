@@ -1,8 +1,9 @@
 # Security updates cover every dependency (`allow` would restrict them too, so it is not used).
-# Version updates come as at most two PRs a week:
+# Version updates:
 # - stripe alone: each release targets one Stripe API version, so a new SDK means re-checking the
 #   fixtures. A failing CI run on this PR is the signal; follow ROADMAP.md "Maintenance".
-# - everything else, grouped into one PR.
+# - minor and patch updates of everything else, grouped into one PR.
+# - each major update in its own PR, so one incompatible major does not block the rest.
 version: 2
 updates:
   - package-ecosystem: npm
@@ -16,3 +17,9 @@ updates:
         applies-to: version-updates
         patterns: ['*']
         exclude-patterns: ['stripe']
+        update-types: [minor, patch]
+    ignore:
+      # TypeScript 7 has no JavaScript compiler API, which ts-jest and tsup's dts build need.
+      # See ROADMAP.md "TypeScript 7". Ignore rules with update-types do not affect security updates.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']

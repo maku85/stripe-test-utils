@@ -1,5 +1,8 @@
-# pnpm 11 fails install on unreviewed dependency build scripts. None is needed here: esbuild and
-# unrs-resolver ship prebuilt binaries as optional platform packages, so their scripts stay off.
 allowBuilds:
-  esbuild: false
-  unrs-resolver: false
+  esbuild: set this to true or false
+  unrs-resolver: set this to true or false
+# pnpm 11 fails install on dependency build scripts nobody has reviewed. None is needed here (esbuild,
+# unrs-resolver, @parcel/watcher ship prebuilt binaries as optional platform packages), so unreviewed
+# scripts are skipped without failing the install: a new transitive dependency with a script must not
+# break CI. Scripts still never run unless listed under allowBuilds.
+strictDepBuilds: false
