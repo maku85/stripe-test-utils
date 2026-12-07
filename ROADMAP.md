@@ -29,6 +29,12 @@ Raising the minimum in `engines` is a breaking change: note it in `CHANGELOG.md`
 
 ---
 
+## TypeScript 7
+
+Blocked: TypeScript 7 (native compiler) does not expose the JavaScript compiler API, which ts-jest and tsup's declaration build (rollup-plugin-dts) need. Dependabot ignores TypeScript major updates until then (`.github/dependabot.yml`). Revisit when ts-jest and tsup support TypeScript 7 directly, or move to the documented workaround (`@typescript/native` for type-checking, `@typescript/typescript6` aliased as `typescript` for the tools), then remove the ignore rule.
+
+---
+
 ## Scenarios (priority)
 
 Currently 5 scenarios. Next, in order (capture each one first: extend `scripts/capture/capture.sh`):
