@@ -1,12 +1,18 @@
-# Only the Stripe SDK: each release targets one Stripe API version, so a new SDK version means
-# re-checking the fixtures. A failing CI run on this PR is the signal; follow ROADMAP.md "Maintenance".
+# Security updates cover every dependency (`allow` would restrict them too, so it is not used).
+# Version updates come as at most two PRs a week:
+# - stripe alone: each release targets one Stripe API version, so a new SDK means re-checking the
+#   fixtures. A failing CI run on this PR is the signal; follow ROADMAP.md "Maintenance".
+# - everything else, grouped into one PR.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
-    allow:
-      - dependency-name: stripe
     commit-message:
       prefix: deps
+    groups:
+      dev-dependencies:
+        applies-to: version-updates
+        patterns: ['*']
+        exclude-patterns: ['stripe']
