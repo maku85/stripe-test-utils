@@ -22,7 +22,7 @@ Support exactly the Node.js release lines that are not end-of-life (schedule: ht
 
 Check the schedule twice a year; do not assume a numbering pattern (from Node 27 on, one major per year and every major becomes LTS, so odd numbers are LTS too):
 
-- **End of April** (a line reaches end-of-life, a new major is released): drop the old line from `engines` in `package.json` and from the CI matrix in `.github/workflows/ci.yml`; add the new major to the CI matrix. Next: **30 April 2027**: drop 22 (`engines` becomes `>=24`), add 27 (released 22 April 2027).
+- **End of April** (a line reaches end-of-life, a new major is released): drop the old line from `engines` in `package.json` and from the CI matrix in `.github/workflows/ci.yml`; add the new major to the CI matrix. Then update the required status checks in the `main` ruleset (Settings → Rules) to the new `Test (Node N)` names: a required check that no longer runs blocks every PR. Next: **30 April 2027**: drop 22 (`engines` becomes `>=24`), add 27 (released 22 April 2027).
 - **End of October** (the newest major becomes LTS): move the build job in `ci.yml` to it if it runs on an older line. Next: **20 October 2027**, Node 27.
 
 Raising the minimum in `engines` is a breaking change: note it in `CHANGELOG.md`.
