@@ -1,7 +1,6 @@
 import type Stripe from 'stripe';
 import type { IdRegistry } from '../id-registry.js';
-
-const CREATED = 1700000000;
+import { CREATED, eventBase } from './event-base.js';
 
 function customerBase(ids: IdRegistry): Stripe.Customer {
   return {
@@ -9,6 +8,7 @@ function customerBase(ids: IdRegistry): Stripe.Customer {
     object: 'customer',
     address: null,
     balance: 0,
+    customer_account: null,
     created: CREATED,
     currency: null,
     default_source: null,
@@ -22,7 +22,7 @@ function customerBase(ids: IdRegistry): Stripe.Customer {
       default_payment_method: ids.get('payment_method'),
       footer: null,
       rendering_options: null,
-    } as unknown as Stripe.Customer.InvoiceSettings,
+    },
     livemode: false,
     metadata: {},
     name: 'Test User',
@@ -32,21 +32,7 @@ function customerBase(ids: IdRegistry): Stripe.Customer {
     shipping: null,
     tax_exempt: 'none',
     test_clock: null,
-  } as unknown as Stripe.Customer;
-}
-
-function eventBase(ids: IdRegistry, type: string, data: Stripe.Event.Data): Stripe.Event {
-  return {
-    id: ids.get('event'),
-    object: 'event',
-    api_version: '2026-04-22.dahlia',
-    created: CREATED,
-    data,
-    livemode: false,
-    pending_webhooks: 0,
-    request: { id: null, idempotency_key: null },
-    type,
-  } as unknown as Stripe.Event;
+  };
 }
 
 export const customerDefaults: Record<string, (ids: IdRegistry) => Stripe.Event> = {
@@ -73,6 +59,7 @@ export const customerDefaults: Record<string, (ids: IdRegistry) => Stripe.Event>
     const obj: Stripe.PaymentMethod = {
       id: ids.get('payment_method'),
       object: 'payment_method',
+      allow_redisplay: 'unspecified',
       billing_details: {
         address: {
           city: null,
@@ -85,9 +72,12 @@ export const customerDefaults: Record<string, (ids: IdRegistry) => Stripe.Event>
         email: 'test@example.com',
         name: 'Test User',
         phone: null,
+        tax_id: null,
       },
       card: {
         brand: 'visa',
+        display_brand: 'visa',
+        regulated_status: 'unregulated',
         checks: { address_line1_check: null, address_postal_code_check: 'pass', cvc_check: 'pass' },
         country: 'US',
         exp_month: 12,
@@ -99,13 +89,14 @@ export const customerDefaults: Record<string, (ids: IdRegistry) => Stripe.Event>
         networks: { available: ['visa'], preferred: null },
         three_d_secure_usage: { supported: true },
         wallet: null,
-      } as unknown as Stripe.PaymentMethod.Card,
+      },
       created: CREATED,
       customer: ids.get('customer'),
+      customer_account: null,
       livemode: false,
       metadata: {},
       type: 'card',
-    } as unknown as Stripe.PaymentMethod;
+    };
     return eventBase(ids, 'payment_method.attached', { object: obj });
   },
 };

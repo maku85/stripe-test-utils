@@ -3,6 +3,7 @@ const PREFIXES = {
   payment_intent: 'pi_',
   subscription: 'sub_',
   invoice: 'in_',
+  invoice_payment: 'inpay_',
   charge: 'ch_',
   payment_method: 'pm_',
   checkout_session: 'cs_',

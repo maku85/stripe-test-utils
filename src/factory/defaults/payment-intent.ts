@@ -1,7 +1,6 @@
 import type Stripe from 'stripe';
 import type { IdRegistry } from '../id-registry.js';
-
-const CREATED = 1700000000;
+import { CREATED, eventBase } from './event-base.js';
 
 function base(ids: IdRegistry): Stripe.PaymentIntent {
   const piId = ids.get('payment_intent');
@@ -26,18 +25,22 @@ function base(ids: IdRegistry): Stripe.PaymentIntent {
     created: CREATED,
     currency: 'usd',
     customer: cusId,
+    customer_account: null,
     description: null,
-    invoice: null,
     last_payment_error: null,
+    allowed_payment_method_types: ['card'],
+    excluded_payment_method_types: null,
     latest_charge: chId,
     livemode: false,
     metadata: {},
+    managed_payments: { enabled: false },
     next_action: null,
     on_behalf_of: null,
     payment_method: pmId,
     payment_method_configuration_details: null,
     payment_method_options: {},
     payment_method_types: ['card'],
+    payment_record: null,
     processing: null,
     receipt_email: null,
     review: null,
@@ -49,21 +52,7 @@ function base(ids: IdRegistry): Stripe.PaymentIntent {
     status: 'succeeded',
     transfer_data: null,
     transfer_group: null,
-  } as unknown as Stripe.PaymentIntent;
-}
-
-function eventBase(ids: IdRegistry, type: string, data: Stripe.Event.Data): Stripe.Event {
-  return {
-    id: ids.get('event'),
-    object: 'event',
-    api_version: '2026-04-22.dahlia',
-    created: CREATED,
-    data,
-    livemode: false,
-    pending_webhooks: 0,
-    request: { id: null, idempotency_key: null },
-    type,
-  } as unknown as Stripe.Event;
+  };
 }
 
 export const paymentIntentDefaults: Record<string, (ids: IdRegistry) => Stripe.Event> = {
@@ -90,17 +79,22 @@ export const paymentIntentDefaults: Record<string, (ids: IdRegistry) => Stripe.E
       latest_charge: ids.get('charge'),
       last_payment_error: {
         charge: ids.get('charge'),
+        advice_code: 'try_again_later',
         code: 'card_declined',
         decline_code: 'insufficient_funds',
+        network_decline_code: '51',
         doc_url: 'https://stripe.com/docs/error-codes/card-declined',
         message: 'Your card has insufficient funds.',
         payment_method: {
           id: ids.get('payment_method'),
           object: 'payment_method',
-          billing_details: { address: null, email: null, name: null, phone: null },
+          allow_redisplay: 'unspecified',
+          billing_details: { address: null, email: null, name: null, phone: null, tax_id: null },
           card: {
             brand: 'visa',
             checks: null,
+            display_brand: 'visa',
+            regulated_status: 'unregulated',
             country: 'US',
             exp_month: 12,
             exp_year: 2034,
@@ -111,15 +105,17 @@ export const paymentIntentDefaults: Record<string, (ids: IdRegistry) => Stripe.E
             networks: null,
             three_d_secure_usage: { supported: true },
             wallet: null,
-          } as unknown as Stripe.PaymentMethod.Card,
+          },
           created: CREATED,
           customer: ids.get('customer'),
+          customer_account: null,
           livemode: false,
           metadata: {},
           type: 'card',
-        } as unknown as Stripe.PaymentMethod,
+        },
+        payment_method_type: 'card',
         type: 'card_error',
-      } as unknown as Stripe.PaymentIntent.LastPaymentError,
+      },
     };
     return eventBase(ids, 'payment_intent.payment_failed', { object: obj });
   },

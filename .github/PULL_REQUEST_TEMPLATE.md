@@ -12,7 +12,9 @@
 ## Checklist
 
 - [ ] Tests added or updated
+- [ ] `pnpm test` passes
 - [ ] `pnpm typecheck` passes
 - [ ] `pnpm lint` passes
 - [ ] `pnpm build` succeeds
+- [ ] New or changed scenarios are backed by events captured from Stripe (`scripts/capture/`)
 - [ ] CHANGELOG.md updated (for user-facing changes)

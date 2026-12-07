@@ -1,7 +1,7 @@
 import type Stripe from 'stripe';
 import type { IdRegistry } from '../id-registry.js';
+import { CREATED, eventBase } from './event-base.js';
 
-const CREATED = 1700000000;
 const PERIOD_START = CREATED;
 const PERIOD_END = CREATED + 30 * 24 * 60 * 60; // +30 days
 
@@ -14,69 +14,114 @@ function subscriptionBase(
     object: 'subscription',
     application: null,
     application_fee_percent: null,
-    automatic_tax: { enabled: false, liability: null },
+    automatic_tax: { disabled_reason: null, enabled: false, liability: null },
     billing_cycle_anchor: PERIOD_START,
     billing_cycle_anchor_config: null,
+    billing_mode: {
+      flexible: { proration_discounts: 'included' },
+      type: 'flexible',
+      updated_at: CREATED,
+    },
+    billing_schedules: [],
     billing_thresholds: null,
     cancel_at: null,
     cancel_at_period_end: false,
     canceled_at: null,
-    cancellation_details: { comment: null, feedback: null, reason: null },
+    cancellation_details: { comment: null, feedback: null, feedback_option: null, reason: null },
     collection_method: 'charge_automatically',
     created: CREATED,
     currency: 'usd',
-    current_period_end: PERIOD_END,
-    current_period_start: PERIOD_START,
     customer: ids.get('customer'),
+    customer_account: null,
     days_until_due: null,
     default_payment_method: ids.get('payment_method'),
     default_source: null,
     default_tax_rates: [],
     description: null,
-    discount: null,
     discounts: [],
     ended_at: null,
     invoice_settings: {
       account_tax_ids: null,
+      custom_fields: null,
+      description: null,
+      footer: null,
       issuer: { type: 'self' },
-    } as unknown as Stripe.Subscription.InvoiceSettings,
+    },
     items: {
       object: 'list',
       data: [
         {
           id: `si_test_${ids.get('subscription').slice(4)}`,
           object: 'subscription_item',
+          billing_thresholds: null,
+          current_trial: null,
+          discounts: [],
+          plan: {
+            id: ids.get('price'),
+            object: 'plan',
+            active: true,
+            amount: 1000,
+            amount_decimal: '1000' as unknown as NonNullable<Stripe.Plan['amount_decimal']>,
+            billing_scheme: 'per_unit',
+            created: CREATED,
+            currency: 'usd',
+            interval: 'month',
+            interval_count: 1,
+            livemode: false,
+            metadata: {},
+            meter: null,
+            nickname: null,
+            product: ids.get('product'),
+            tiers_mode: null,
+            transform_usage: null,
+            trial_period_days: null,
+            usage_type: 'licensed',
+          },
           created: CREATED,
+          current_period_end: PERIOD_END,
+          current_period_start: PERIOD_START,
           metadata: {},
           price: {
             id: ids.get('price'),
             object: 'price',
             active: true,
+            billing_scheme: 'per_unit',
+            created: CREATED,
             currency: 'usd',
+            custom_unit_amount: null,
             livemode: false,
+            lookup_key: null,
             metadata: {},
             nickname: null,
             product: ids.get('product'),
             recurring: {
               interval: 'month',
+              meter: null,
               interval_count: 1,
               trial_period_days: null,
               usage_type: 'licensed',
             },
+            tax_behavior: 'unspecified',
+            tiers_mode: null,
+            transform_quantity: null,
             type: 'recurring',
             unit_amount: 1000,
-            unit_amount_decimal: '1000',
-          } as unknown as Stripe.Price,
+            // Webhook payloads carry decimals as strings; the SDK type says Decimal, but constructEvent is a plain JSON.parse.
+            unit_amount_decimal: '1000' as unknown as NonNullable<
+              Stripe.Price['unit_amount_decimal']
+            >,
+          },
           quantity: 1,
           subscription: ids.get('subscription'),
           tax_rates: [],
-        } as unknown as Stripe.SubscriptionItem,
+        },
       ],
       has_more: false,
       url: '/v1/subscription_items',
-    } as unknown as Stripe.ApiList<Stripe.SubscriptionItem>,
+    },
     latest_invoice: ids.get('invoice'),
     livemode: false,
+    managed_payments: null,
     metadata: {},
     next_pending_invoice_item_invoice: null,
     on_behalf_of: null,
@@ -91,23 +136,11 @@ function subscriptionBase(
     test_clock: null,
     transfer_data: null,
     trial_end: null,
-    trial_settings: { end_behavior: { missing_payment_method: 'create_invoice' } },
+    trial_settings: {
+      end_behavior: { billing_cycle_anchor: 'now', missing_payment_method: 'create_invoice' },
+    },
     trial_start: null,
-  } as unknown as Stripe.Subscription;
-}
-
-function eventBase(ids: IdRegistry, type: string, data: Stripe.Event.Data): Stripe.Event {
-  return {
-    id: ids.get('event'),
-    object: 'event',
-    api_version: '2026-04-22.dahlia',
-    created: CREATED,
-    data,
-    livemode: false,
-    pending_webhooks: 0,
-    request: { id: null, idempotency_key: null },
-    type,
-  } as unknown as Stripe.Event;
+  };
 }
 
 export const subscriptionDefaults: Record<string, (ids: IdRegistry) => Stripe.Event> = {
@@ -131,7 +164,7 @@ export const subscriptionDefaults: Record<string, (ids: IdRegistry) => Stripe.Ev
 
   'customer.subscription.trial_will_end': (ids) => {
     const trialEnd = CREATED + 3 * 24 * 60 * 60; // 3 days from now
-    const obj = {
+    const obj: Stripe.Subscription = {
       ...subscriptionBase(ids, 'trialing'),
       trial_start: CREATED - 27 * 24 * 60 * 60,
       trial_end: trialEnd,

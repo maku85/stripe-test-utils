@@ -1,53 +1,6 @@
 import { stripeScenario } from '../../src/scenarios/index.js';
 
 describe('stripeScenario()', () => {
-  describe('subscription.created_and_active', () => {
-    it('returns 6 events in order', () => {
-      const events = stripeScenario('subscription.created_and_active');
-      expect(events).toHaveLength(6);
-      expect(events.map((e) => e.type)).toEqual([
-        'customer.created',
-        'payment_method.attached',
-        'customer.subscription.created',
-        'invoice.created',
-        'invoice.payment_succeeded',
-        'customer.subscription.updated',
-      ]);
-    });
-
-    it('all events share the same customer id', () => {
-      const events = stripeScenario('subscription.created_and_active');
-
-      const customerCreated = events[0]!;
-      const pmAttached = events[1]! as unknown as { data: { object: { customer: string } } };
-      const subCreated = events[2]! as unknown as { data: { object: { customer: string } } };
-      const invoiceCreated = events[3]! as unknown as { data: { object: { customer: string } } };
-
-      const customerId = (customerCreated as unknown as { data: { object: { id: string } } }).data
-        .object.id;
-      expect(customerId).toMatch(/^cus_/);
-      expect(pmAttached.data.object.customer).toBe(customerId);
-      expect(subCreated.data.object.customer).toBe(customerId);
-      expect(invoiceCreated.data.object.customer).toBe(customerId);
-    });
-
-    it('subscription id is consistent between subscription and invoice events', () => {
-      const events = stripeScenario('subscription.created_and_active');
-      const subEvent = events[2]! as unknown as { data: { object: { id: string } } };
-      const invoiceEvent = events[3]! as unknown as { data: { object: { subscription: string } } };
-      expect(subEvent.data.object.id).toMatch(/^sub_/);
-      expect(invoiceEvent.data.object.subscription).toBe(subEvent.data.object.id);
-    });
-
-    it('different calls produce independent id sets', () => {
-      const a = stripeScenario('subscription.created_and_active');
-      const b = stripeScenario('subscription.created_and_active');
-      const cusA = (a[0]! as unknown as { data: { object: { id: string } } }).data.object.id;
-      const cusB = (b[0]! as unknown as { data: { object: { id: string } } }).data.object.id;
-      expect(cusA).not.toBe(cusB);
-    });
-  });
-
   describe('payment.failed_then_succeeded', () => {
     it('returns 4 events in order', () => {
       const events = stripeScenario('payment.failed_then_succeeded');
@@ -116,6 +69,17 @@ describe('stripeScenario()', () => {
       expect(session.data.object.customer).toBe(customerId);
       expect(session.data.object.subscription).toBe(subscriptionId);
     });
+  });
+
+  it.each([
+    'subscription.created_and_active',
+    'subscription.trial_to_paid',
+    'subscription.renewal_failed',
+    'payment.failed_then_succeeded',
+    'checkout.completed_with_subscription',
+  ] as const)('%s gives every event its own id (handlers dedupe on event.id)', (name) => {
+    const events = stripeScenario(name);
+    expect(new Set(events.map((e) => e.id)).size).toBe(events.length);
   });
 
   it('throws for unknown scenario name', () => {

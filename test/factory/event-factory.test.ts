@@ -2,6 +2,12 @@ import Stripe from 'stripe';
 import { stripeEvent } from '../../src/factory/event-factory.js';
 
 describe('stripeEvent()', () => {
+  // Fixtures are hand-written for one API version: bumping the `stripe` devDependency must fail here
+  // (and in tsc) until the fixtures are reviewed against the new shapes.
+  it('targets the API version of the installed stripe SDK', () => {
+    expect(stripeEvent('customer.created').api_version).toBe(Stripe.API_VERSION);
+  });
+
   it('returns a complete event for payment_intent.succeeded', () => {
     const event = stripeEvent('payment_intent.succeeded');
     expect(event.type).toBe('payment_intent.succeeded');

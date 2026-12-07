@@ -21,6 +21,9 @@ type EventTypeMap = {
   'invoice.finalized': Stripe.InvoiceFinalizedEvent;
   'invoice.payment_succeeded': Stripe.InvoicePaymentSucceededEvent;
   'invoice.payment_failed': Stripe.InvoicePaymentFailedEvent;
+  'invoice.paid': Stripe.InvoicePaidEvent;
+  'invoice.updated': Stripe.InvoiceUpdatedEvent;
+  'invoice_payment.paid': Stripe.InvoicePaymentPaidEvent;
   'customer.created': Stripe.CustomerCreatedEvent;
   'customer.updated': Stripe.CustomerUpdatedEvent;
   'customer.deleted': Stripe.CustomerDeletedEvent;

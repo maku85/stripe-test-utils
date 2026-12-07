@@ -1,0 +1,12 @@
+# Only the Stripe SDK: each release targets one Stripe API version, so a new SDK version means
+# re-checking the fixtures. A failing CI run on this PR is the signal; follow ROADMAP.md "Maintenance".
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    allow:
+      - dependency-name: stripe
+    commit-message:
+      prefix: deps

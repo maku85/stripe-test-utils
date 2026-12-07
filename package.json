@@ -1,7 +1,7 @@
 {
   "name": "stripe-test-utils",
-  "version": "0.1.0",
-  "description": "Test utilities for Node.js applications integrating Stripe — type-safe event factories, signed webhooks, scenario builders, and custom matchers",
+  "version": "0.2.0",
+  "description": "Type-checked Stripe webhook event fixtures and lifecycle scenarios (subscriptions, invoices, payments) for unit-testing webhook handlers",
   "license": "MIT",
   "author": "Maku",
   "repository": {
@@ -22,8 +22,9 @@
     "typescript",
     "payments"
   ],
+  "packageManager": "pnpm@11.9.0",
   "engines": {
-    "node": ">=18"
+    "node": ">=22"
   },
   "type": "module",
   "exports": {
@@ -35,16 +36,6 @@
       "require": {
         "types": "./dist/index.d.cts",
         "default": "./dist/index.cjs"
-      }
-    },
-    "./matchers": {
-      "import": {
-        "types": "./dist/matchers/index.d.ts",
-        "default": "./dist/matchers/index.js"
-      },
-      "require": {
-        "types": "./dist/matchers/index.d.cts",
-        "default": "./dist/matchers/index.cjs"
       }
     }
   },
@@ -66,24 +57,13 @@
     "format": "biome format --write src test"
   },
   "peerDependencies": {
-    "stripe": "^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0 || ^22.0.0",
-    "supertest": "^6.0.0 || ^7.0.0"
-  },
-  "peerDependenciesMeta": {
-    "supertest": {
-      "optional": true
-    }
+    "stripe": "^23.2.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.14",
-    "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
-    "@types/supertest": "^7.2.0",
-    "express": "^5.2.1",
-    "fastify": "^5.8.5",
     "jest": "^30.3.0",
-    "stripe": "^22.1.0",
-    "supertest": "^7.2.2",
+    "stripe": "^23.2.0",
     "ts-jest": "^29.4.9",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3"
