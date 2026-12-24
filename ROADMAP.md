@@ -8,7 +8,7 @@ Out of scope: HTTP/framework helpers (use supertest, Fastify `inject`, or a full
 
 ## Maintenance: Stripe SDK upgrades
 
-Each release targets one Stripe API version (the one pinned by the `stripe` SDK major). To move to a new one:
+Each release targets one Stripe API version, the one pinned by the `stripe` SDK version (stripe-node can move to a new API version in a minor release). To move to a new one:
 
 1. Bump the `stripe` devDependency and the `stripe` peer range.
 2. Run `pnpm typecheck`: every fixture field that was added, removed or retyped fails to compile. Fix the fixtures, then update `API_VERSION` in `src/factory/defaults/event-base.ts`.

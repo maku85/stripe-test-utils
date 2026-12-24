@@ -1,6 +1,6 @@
 {
   "name": "stripe-test-utils",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Type-checked Stripe webhook event fixtures and lifecycle scenarios (subscriptions, invoices, payments) for unit-testing webhook handlers",
   "license": "MIT",
   "author": "Maku",
