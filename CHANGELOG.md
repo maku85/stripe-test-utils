@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-24
+
 ### Changed
 
 - **Breaking:** targets Stripe API `2026-12-16.endive`, the version pinned by `stripe` 23.4.0; the `stripe` peer dependency is now `^23.4.0` (was `^23.2.0`). Subscriptions now carry `collection_details` (`null`), the only payload change in the events captured from Stripe test mode.
