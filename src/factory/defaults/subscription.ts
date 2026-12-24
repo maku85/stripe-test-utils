@@ -28,6 +28,7 @@ function subscriptionBase(
     cancel_at_period_end: false,
     canceled_at: null,
     cancellation_details: { comment: null, feedback: null, feedback_option: null, reason: null },
+    collection_details: null,
     collection_method: 'charge_automatically',
     created: CREATED,
     currency: 'usd',

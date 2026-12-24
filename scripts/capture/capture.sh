@@ -63,7 +63,10 @@ printf '%s\n' "A $CUS_A" "B $CUS_B" "C $CUS_C" > flows
 advance $((T0 + 11*DAY + 3600))   # A: trial_will_end
 advance $((T0 + 15*DAY))          # A: trial ends, first charge
 advance $((T0 + 32*DAY))          # B, C: first renewal (C fails)
-advance $((T0 + 40*DAY))          # C: first retry
+# C: first retry only. Stripe picks the retry times (Smart Retries or the account's schedule), so read
+# the next one instead of advancing a fixed number of days, which could take in later retries too.
+RETRY=$(s get /v1/invoices -d customer="$CUS_C" -d limit=1 | need '.data[0].next_payment_attempt')
+advance $((RETRY + 3600))
 sleep 15                          # let the last deliveries arrive
 kill $LISTEN
 

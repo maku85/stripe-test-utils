@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** targets Stripe API `2026-12-16.endive`, the version pinned by `stripe` 23.4.0; the `stripe` peer dependency is now `^23.4.0` (was `^23.2.0`). Subscriptions now carry `collection_details` (`null`), the only payload change in the events captured from Stripe test mode.
+- `scripts/capture/capture.sh` records only the first retry of a failed renewal, at the time Stripe schedules it, instead of advancing the test clock a fixed 8 days: with Smart Retries the number of attempts in that window varies.
+
 ## [0.2.0] - 2026-12-07
 
 ### Added

@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import Stripe from 'stripe';
 import { type ScenarioName, stripeScenario } from '../../src/scenarios/index.js';
 
-// test/fixtures/captured holds anonymized events recorded from Stripe test mode (API 2026-11-18.endive) with a
+// test/fixtures/captured holds anonymized events recorded from Stripe test mode (API 2026-12-16.endive) with a
 // test clock. Re-capture them when moving to a new API version (see ROADMAP.md, "Maintenance").
 // Stripe does not guarantee delivery order, so every comparison here is order-independent.
 

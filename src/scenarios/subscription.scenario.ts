@@ -3,7 +3,7 @@ import { CREATED } from '../factory/defaults/event-base.js';
 import { buildEventWithRegistry, type SupportedEventType } from '../factory/event-factory.js';
 import { IdRegistry } from '../factory/id-registry.js';
 
-// Event sets and object states below mirror sequences captured from Stripe test mode (API 2026-11-18.endive).
+// Event sets and object states below mirror sequences captured from Stripe test mode (API 2026-12-16.endive).
 // Stripe sends events of one burst in no guaranteed order; the order here is the lifecycle order.
 
 const HOUR = 60 * 60;

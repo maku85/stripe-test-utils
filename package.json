@@ -57,13 +57,13 @@
     "format": "biome format --write src test"
   },
   "peerDependencies": {
-    "stripe": "^23.2.0"
+    "stripe": "^23.4.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.14",
     "@types/jest": "^30.0.0",
     "jest": "^30.3.0",
-    "stripe": "^23.2.0",
+    "stripe": "^23.4.0",
     "ts-jest": "^29.4.9",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3"

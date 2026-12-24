@@ -53,7 +53,7 @@ body:
     attributes:
       label: Stripe API version of your account or webhook endpoint
       description: Payload shapes depend on it. Shown in the Dashboard (Developers → API version) or as `api_version` on the events you receive.
-      placeholder: e.g. 2026-11-18.endive
+      placeholder: e.g. 2026-12-16.endive
     validations:
       required: false
 

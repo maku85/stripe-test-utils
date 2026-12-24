@@ -2,7 +2,7 @@ import type Stripe from 'stripe';
 import type { IdRegistry } from '../id-registry.js';
 
 // Fixtures are written against this API version; keep in sync with the `stripe` devDependency.
-export const API_VERSION = '2026-11-18.endive';
+export const API_VERSION = '2026-12-16.endive';
 export const CREATED = 1700000000;
 
 export function eventBase(ids: IdRegistry, type: string, data: Stripe.Event.Data): Stripe.Event {

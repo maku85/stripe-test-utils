@@ -41,10 +41,11 @@ pnpm add -D stripe-test-utils stripe
 
 ### Compatibility
 
-Each release targets **one** Stripe API version, the one pinned by the matching `stripe` SDK major:
+Each release targets **one** Stripe API version, the one pinned by the matching `stripe` SDK version (stripe-node can move to a new API version in a minor release):
 
 | stripe-test-utils | `stripe` peer | Payload shapes (`api_version`) |
 |---|---|---|
+| 0.3.x | ^23.4 | `2026-12-16.endive` |
 | 0.2.x | ^23.2 | `2026-11-18.endive` |
 
 Requires Node.js 22 or later; tested on 22, 24 and 26.

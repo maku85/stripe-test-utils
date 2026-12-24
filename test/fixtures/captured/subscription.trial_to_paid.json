@@ -1,7 +1,7 @@
 [
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683468,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126715,
   "data": {
    "object": {
     "allow_redisplay": "unspecified",
@@ -46,7 +46,7 @@
      },
      "wallet": null
     },
-    "created": 1796683468,
+    "created": 1798126714,
     "customer": "cus_000000000031",
     "customer_account": null,
     "id": "pm_000000000032",
@@ -68,13 +68,13 @@
   "type": "payment_method.attached"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683468,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126715,
   "data": {
    "object": {
     "address": null,
     "balance": 0,
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": null,
     "customer_account": null,
     "default_source": null,
@@ -83,7 +83,7 @@
     "discount": null,
     "email": "test@example.com",
     "id": "cus_000000000031",
-    "invoice_prefix": "UIYP8CLN",
+    "invoice_prefix": "IBHLZVYY",
     "invoice_settings": {
      "custom_fields": null,
      "default_payment_method": "pm_000000000032",
@@ -113,8 +113,8 @@
   "type": "customer.created"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683470,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126717,
   "data": {
    "object": {
     "account_country": "LI",
@@ -139,7 +139,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_create",
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -157,7 +157,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1796683466,
+    "effective_at": 1798126711,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -197,8 +197,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1797893066,
-        "start": 1796683466
+        "end": 1799336311,
+        "start": 1798126711
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -223,7 +223,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0001",
+    "number": "IBHLZVYY-0001",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -239,8 +239,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1796683466,
-    "period_start": 1796683466,
+    "period_end": 1798126711,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -251,9 +251,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1796683466,
+     "finalized_at": 1798126711,
      "marked_uncollectible_at": null,
-     "paid_at": 1796683466,
+     "paid_at": 1798126711,
      "voided_at": null
     },
     "subtotal": 0,
@@ -278,8 +278,8 @@
   "type": "invoice.finalized"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683470,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126717,
   "data": {
    "object": {
     "account_country": "LI",
@@ -304,7 +304,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_create",
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -322,7 +322,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1796683466,
+    "effective_at": 1798126711,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -362,8 +362,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1797893066,
-        "start": 1796683466
+        "end": 1799336311,
+        "start": 1798126711
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -388,7 +388,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0001",
+    "number": "IBHLZVYY-0001",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -404,8 +404,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1796683466,
-    "period_start": 1796683466,
+    "period_end": 1798126711,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -416,9 +416,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1796683466,
+     "finalized_at": 1798126711,
      "marked_uncollectible_at": null,
-     "paid_at": 1796683466,
+     "paid_at": 1798126711,
      "voided_at": null
     },
     "subtotal": 0,
@@ -443,8 +443,8 @@
   "type": "invoice.paid"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683470,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126717,
   "data": {
    "object": {
     "application": null,
@@ -454,14 +454,14 @@
      "enabled": false,
      "liability": null
     },
-    "billing_cycle_anchor": 1797893066,
+    "billing_cycle_anchor": 1799336311,
     "billing_cycle_anchor_config": null,
     "billing_mode": {
      "flexible": {
       "proration_discounts": "included"
      },
      "type": "flexible",
-     "updated_at": 1796683466
+     "updated_at": 1798126711
     },
     "billing_schedules": [],
     "billing_thresholds": null,
@@ -474,8 +474,9 @@
      "feedback_option": null,
      "reason": null
     },
+    "collection_details": null,
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "customer": "cus_000000000031",
     "customer_account": null,
@@ -500,9 +501,9 @@
      "data": [
       {
        "billing_thresholds": null,
-       "created": 1796683466,
-       "current_period_end": 1797893066,
-       "current_period_start": 1796683466,
+       "created": 1798126711,
+       "current_period_end": 1799336311,
+       "current_period_start": 1798126711,
        "current_trial": null,
        "discounts": [],
        "id": "si_000000000039",
@@ -513,7 +514,7 @@
         "amount": 1000,
         "amount_decimal": "1000",
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "id": "price_000000000015",
         "interval": "month",
@@ -532,7 +533,7 @@
        "price": {
         "active": true,
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "custom_unit_amount": null,
         "id": "price_000000000015",
@@ -589,7 +590,7 @@
      "amount": 1000,
      "amount_decimal": "1000",
      "billing_scheme": "per_unit",
-     "created": 1796683467,
+     "created": 1798126713,
      "currency": "usd",
      "id": "price_000000000015",
      "interval": "month",
@@ -607,18 +608,18 @@
     },
     "quantity": 1,
     "schedule": null,
-    "start_date": 1796683466,
+    "start_date": 1798126711,
     "status": "trialing",
     "test_clock": "clock_000000000005",
     "transfer_data": null,
-    "trial_end": 1797893066,
+    "trial_end": 1799336311,
     "trial_settings": {
      "end_behavior": {
       "billing_cycle_anchor": "now",
       "missing_payment_method": "create_invoice"
      }
     },
-    "trial_start": 1796683466
+    "trial_start": 1798126711
    }
   },
   "id": "evt_000000000043",
@@ -632,8 +633,8 @@
   "type": "customer.subscription.created"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683470,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126717,
   "data": {
    "object": {
     "account_country": "LI",
@@ -658,7 +659,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_create",
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -676,7 +677,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1796683466,
+    "effective_at": 1798126711,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -716,8 +717,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1797893066,
-        "start": 1796683466
+        "end": 1799336311,
+        "start": 1798126711
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -742,7 +743,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0001",
+    "number": "IBHLZVYY-0001",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -758,8 +759,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1796683466,
-    "period_start": 1796683466,
+    "period_end": 1798126711,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -770,9 +771,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1796683466,
+     "finalized_at": 1798126711,
      "marked_uncollectible_at": null,
-     "paid_at": 1796683466,
+     "paid_at": 1798126711,
      "voided_at": null
     },
     "subtotal": 0,
@@ -797,8 +798,8 @@
   "type": "invoice.created"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683470,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126717,
   "data": {
    "object": {
     "account_country": "LI",
@@ -823,7 +824,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_create",
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -841,7 +842,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1796683466,
+    "effective_at": 1798126711,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -881,8 +882,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1797893066,
-        "start": 1796683466
+        "end": 1799336311,
+        "start": 1798126711
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -907,7 +908,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0001",
+    "number": "IBHLZVYY-0001",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -923,8 +924,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1796683466,
-    "period_start": 1796683466,
+    "period_end": 1798126711,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -935,9 +936,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1796683466,
+     "finalized_at": 1798126711,
      "marked_uncollectible_at": null,
-     "paid_at": 1796683466,
+     "paid_at": 1798126711,
      "voided_at": null
     },
     "subtotal": 0,
@@ -962,8 +963,8 @@
   "type": "invoice.payment_succeeded"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683489,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126738,
   "data": {
    "object": {
     "application": null,
@@ -973,14 +974,14 @@
      "enabled": false,
      "liability": null
     },
-    "billing_cycle_anchor": 1797893066,
+    "billing_cycle_anchor": 1799336311,
     "billing_cycle_anchor_config": null,
     "billing_mode": {
      "flexible": {
       "proration_discounts": "included"
      },
      "type": "flexible",
-     "updated_at": 1796683466
+     "updated_at": 1798126711
     },
     "billing_schedules": [],
     "billing_thresholds": null,
@@ -993,8 +994,9 @@
      "feedback_option": null,
      "reason": null
     },
+    "collection_details": null,
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "customer": "cus_000000000031",
     "customer_account": null,
@@ -1019,9 +1021,9 @@
      "data": [
       {
        "billing_thresholds": null,
-       "created": 1796683466,
-       "current_period_end": 1797893066,
-       "current_period_start": 1796683466,
+       "created": 1798126711,
+       "current_period_end": 1799336311,
+       "current_period_start": 1798126711,
        "current_trial": null,
        "discounts": [],
        "id": "si_000000000039",
@@ -1032,7 +1034,7 @@
         "amount": 1000,
         "amount_decimal": "1000",
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "id": "price_000000000015",
         "interval": "month",
@@ -1051,7 +1053,7 @@
        "price": {
         "active": true,
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "custom_unit_amount": null,
         "id": "price_000000000015",
@@ -1108,7 +1110,7 @@
      "amount": 1000,
      "amount_decimal": "1000",
      "billing_scheme": "per_unit",
-     "created": 1796683467,
+     "created": 1798126713,
      "currency": "usd",
      "id": "price_000000000015",
      "interval": "month",
@@ -1126,18 +1128,18 @@
     },
     "quantity": 1,
     "schedule": null,
-    "start_date": 1796683466,
+    "start_date": 1798126711,
     "status": "trialing",
     "test_clock": "clock_000000000005",
     "transfer_data": null,
-    "trial_end": 1797893066,
+    "trial_end": 1799336311,
     "trial_settings": {
      "end_behavior": {
       "billing_cycle_anchor": "now",
       "missing_payment_method": "create_invoice"
      }
     },
-    "trial_start": 1796683466
+    "trial_start": 1798126711
    }
   },
   "id": "evt_000000000046",
@@ -1151,8 +1153,8 @@
   "type": "customer.subscription.trial_will_end"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683496,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126753,
   "data": {
    "object": {
     "account_country": "LI",
@@ -1174,10 +1176,10 @@
      "provider": null,
      "status": null
     },
-    "automatically_finalizes_at": 1798152266,
+    "automatically_finalizes_at": 1799595511,
     "billing_reason": "subscription_cycle",
     "collection_method": "charge_000000000010",
-    "created": 1797893066,
+    "created": 1799336311,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -1235,8 +1237,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1800571466,
-        "start": 1797893066
+        "end": 1802014711,
+        "start": 1799336311
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -1260,7 +1262,7 @@
     },
     "livemode": false,
     "metadata": {},
-    "next_payment_attempt": 1797896666,
+    "next_payment_attempt": 1799339911,
     "number": null,
     "object": "invoice",
     "on_behalf_of": null,
@@ -1277,8 +1279,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1797893066,
-    "period_start": 1796683466,
+    "period_end": 1799336311,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -1316,8 +1318,8 @@
   "type": "invoice.created"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683496,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126753,
   "data": {
    "object": {
     "application": null,
@@ -1327,14 +1329,14 @@
      "enabled": false,
      "liability": null
     },
-    "billing_cycle_anchor": 1797893066,
+    "billing_cycle_anchor": 1799336311,
     "billing_cycle_anchor_config": null,
     "billing_mode": {
      "flexible": {
       "proration_discounts": "included"
      },
      "type": "flexible",
-     "updated_at": 1796683466
+     "updated_at": 1798126711
     },
     "billing_schedules": [],
     "billing_thresholds": null,
@@ -1347,8 +1349,9 @@
      "feedback_option": null,
      "reason": null
     },
+    "collection_details": null,
     "collection_method": "charge_000000000010",
-    "created": 1796683466,
+    "created": 1798126711,
     "currency": "usd",
     "customer": "cus_000000000031",
     "customer_account": null,
@@ -1373,9 +1376,9 @@
      "data": [
       {
        "billing_thresholds": null,
-       "created": 1796683466,
-       "current_period_end": 1800571466,
-       "current_period_start": 1797893066,
+       "created": 1798126711,
+       "current_period_end": 1802014711,
+       "current_period_start": 1799336311,
        "current_trial": null,
        "discounts": [],
        "id": "si_000000000039",
@@ -1386,7 +1389,7 @@
         "amount": 1000,
         "amount_decimal": "1000",
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "id": "price_000000000015",
         "interval": "month",
@@ -1405,7 +1408,7 @@
        "price": {
         "active": true,
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "custom_unit_amount": null,
         "id": "price_000000000015",
@@ -1462,7 +1465,7 @@
      "amount": 1000,
      "amount_decimal": "1000",
      "billing_scheme": "per_unit",
-     "created": 1796683467,
+     "created": 1798126713,
      "currency": "usd",
      "id": "price_000000000015",
      "interval": "month",
@@ -1480,27 +1483,27 @@
     },
     "quantity": 1,
     "schedule": null,
-    "start_date": 1796683466,
+    "start_date": 1798126711,
     "status": "active",
     "test_clock": "clock_000000000005",
     "transfer_data": null,
-    "trial_end": 1797893066,
+    "trial_end": 1799336311,
     "trial_settings": {
      "end_behavior": {
       "billing_cycle_anchor": "now",
       "missing_payment_method": "create_invoice"
      }
     },
-    "trial_start": 1796683466
+    "trial_start": 1798126711
    },
    "previous_attributes": {
     "items": {
      "data": [
       {
        "billing_thresholds": null,
-       "created": 1796683466,
-       "current_period_end": 1797893066,
-       "current_period_start": 1796683466,
+       "created": 1798126711,
+       "current_period_end": 1799336311,
+       "current_period_start": 1798126711,
        "current_trial": null,
        "discounts": [],
        "id": "si_000000000039",
@@ -1511,7 +1514,7 @@
         "amount": 1000,
         "amount_decimal": "1000",
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "id": "price_000000000015",
         "interval": "month",
@@ -1530,7 +1533,7 @@
        "price": {
         "active": true,
         "billing_scheme": "per_unit",
-        "created": 1796683467,
+        "created": 1798126713,
         "currency": "usd",
         "custom_unit_amount": null,
         "id": "price_000000000015",
@@ -1575,8 +1578,8 @@
   "type": "customer.subscription.updated"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683501,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126757,
   "data": {
    "object": {
     "allowed_payment_method_types": [
@@ -1598,7 +1601,7 @@
     "capture_method": "automatic",
     "client_secret": "redacted_secret",
     "confirmation_method": "automatic",
-    "created": 1796683498,
+    "created": 1798126755,
     "currency": "usd",
     "customer": "cus_000000000031",
     "customer_account": null,
@@ -1664,8 +1667,8 @@
   "type": "payment_intent.succeeded"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683501,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126757,
   "data": {
    "object": {
     "amount": 1000,
@@ -1691,7 +1694,7 @@
     },
     "calculated_statement_descriptor": "PEACH DOME",
     "captured": true,
-    "created": 1796683500,
+    "created": 1798126756,
     "currency": "usd",
     "customer": "cus_000000000031",
     "description": "Subscription update",
@@ -1715,7 +1718,7 @@
      "network_status": "approved_by_network",
      "reason": null,
      "risk_level": "normal",
-     "risk_score": 4,
+     "risk_score": 11,
      "seller_message": "Payment complete.",
      "type": "authorized"
     },
@@ -1725,7 +1728,7 @@
     "payment_method_details": {
      "card": {
       "amount_authorized": 1000,
-      "authorization_code": "007507",
+      "authorization_code": "834671",
       "brand": "visa",
       "checks": {
        "address_line1_check": null,
@@ -1794,8 +1797,8 @@
   "type": "charge.succeeded"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683502,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126758,
   "data": {
    "object": {
     "allowed_payment_method_types": [
@@ -1817,7 +1820,7 @@
     "capture_method": "automatic",
     "client_secret": "redacted_secret",
     "confirmation_method": "automatic",
-    "created": 1796683498,
+    "created": 1798126755,
     "currency": "usd",
     "customer": "cus_000000000031",
     "customer_account": null,
@@ -1878,8 +1881,8 @@
   "type": "payment_intent.created"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683502,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126758,
   "data": {
    "object": {
     "account_country": "LI",
@@ -1904,7 +1907,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_cycle",
     "collection_method": "charge_000000000010",
-    "created": 1797893066,
+    "created": 1799336311,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -1922,7 +1925,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1797896666,
+    "effective_at": 1799339911,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -1962,8 +1965,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1800571466,
-        "start": 1797893066
+        "end": 1802014711,
+        "start": 1799336311
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -1988,7 +1991,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0002",
+    "number": "IBHLZVYY-0002",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -2004,8 +2007,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1797893066,
-    "period_start": 1796683466,
+    "period_end": 1799336311,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -2016,9 +2019,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1797896666,
+     "finalized_at": 1799339911,
      "marked_uncollectible_at": null,
-     "paid_at": 1797896666,
+     "paid_at": 1799339911,
      "voided_at": null
     },
     "subtotal": 1000,
@@ -2029,7 +2032,7 @@
     "total_excluding_tax": 1000,
     "total_pretax_credit_amounts": [],
     "total_taxes": [],
-    "webhooks_delivered_at": 1797893066
+    "webhooks_delivered_at": 1799336311
    },
    "previous_attributes": {
     "amount_paid": 0,
@@ -2037,12 +2040,12 @@
     "attempt_count": 0,
     "attempted": false,
     "auto_advance": true,
-    "automatically_finalizes_at": 1797896666,
+    "automatically_finalizes_at": 1799339911,
     "effective_at": null,
     "ending_balance": null,
     "hosted_invoice_url": null,
     "invoice_pdf": null,
-    "next_payment_attempt": 1797896666,
+    "next_payment_attempt": 1799339911,
     "number": null,
     "status": "draft",
     "status_transitions": {
@@ -2062,8 +2065,8 @@
   "type": "invoice.updated"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683502,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126758,
   "data": {
    "object": {
     "account_country": "LI",
@@ -2088,7 +2091,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_cycle",
     "collection_method": "charge_000000000010",
-    "created": 1797893066,
+    "created": 1799336311,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -2106,7 +2109,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1797896666,
+    "effective_at": 1799339911,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -2146,8 +2149,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1800571466,
-        "start": 1797893066
+        "end": 1802014711,
+        "start": 1799336311
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -2171,8 +2174,8 @@
     },
     "livemode": false,
     "metadata": {},
-    "next_payment_attempt": 1797896666,
-    "number": "UIYP8CLN-0002",
+    "next_payment_attempt": 1799339911,
+    "number": "IBHLZVYY-0002",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -2188,8 +2191,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1797893066,
-    "period_start": 1796683466,
+    "period_end": 1799336311,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -2200,7 +2203,7 @@
     "statement_descriptor": null,
     "status": "open",
     "status_transitions": {
-     "finalized_at": 1797896666,
+     "finalized_at": 1799339911,
      "marked_uncollectible_at": null,
      "paid_at": null,
      "voided_at": null
@@ -2213,7 +2216,7 @@
     "total_excluding_tax": 1000,
     "total_pretax_credit_amounts": [],
     "total_taxes": [],
-    "webhooks_delivered_at": 1797893066
+    "webhooks_delivered_at": 1799336311
    }
   },
   "id": "evt_000000000058",
@@ -2227,8 +2230,8 @@
   "type": "invoice.finalized"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683502,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126758,
   "data": {
    "object": {
     "account_country": "LI",
@@ -2253,7 +2256,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_cycle",
     "collection_method": "charge_000000000010",
-    "created": 1797893066,
+    "created": 1799336311,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -2271,7 +2274,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1797896666,
+    "effective_at": 1799339911,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -2311,8 +2314,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1800571466,
-        "start": 1797893066
+        "end": 1802014711,
+        "start": 1799336311
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -2337,7 +2340,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0002",
+    "number": "IBHLZVYY-0002",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -2353,8 +2356,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1797893066,
-    "period_start": 1796683466,
+    "period_end": 1799336311,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -2365,9 +2368,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1797896666,
+     "finalized_at": 1799339911,
      "marked_uncollectible_at": null,
-     "paid_at": 1797896666,
+     "paid_at": 1799339911,
      "voided_at": null
     },
     "subtotal": 1000,
@@ -2378,7 +2381,7 @@
     "total_excluding_tax": 1000,
     "total_pretax_credit_amounts": [],
     "total_taxes": [],
-    "webhooks_delivered_at": 1797893066
+    "webhooks_delivered_at": 1799336311
    }
   },
   "id": "evt_000000000059",
@@ -2392,8 +2395,8 @@
   "type": "invoice.paid"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683502,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126758,
   "data": {
    "object": {
     "account_country": "LI",
@@ -2418,7 +2421,7 @@
     "automatically_finalizes_at": null,
     "billing_reason": "subscription_cycle",
     "collection_method": "charge_000000000010",
-    "created": 1797893066,
+    "created": 1799336311,
     "currency": "usd",
     "custom_fields": null,
     "customer": "cus_000000000031",
@@ -2436,7 +2439,7 @@
     "description": null,
     "discounts": [],
     "due_date": null,
-    "effective_at": 1797896666,
+    "effective_at": 1799339911,
     "ending_balance": 0,
     "footer": null,
     "from_invoice": null,
@@ -2476,8 +2479,8 @@
         "type": "subscription_item_details"
        },
        "period": {
-        "end": 1800571466,
-        "start": 1797893066
+        "end": 1802014711,
+        "start": 1799336311
        },
        "pretax_credit_amounts": [],
        "pricing": {
@@ -2502,7 +2505,7 @@
     "livemode": false,
     "metadata": {},
     "next_payment_attempt": null,
-    "number": "UIYP8CLN-0002",
+    "number": "IBHLZVYY-0002",
     "object": "invoice",
     "on_behalf_of": null,
     "parent": {
@@ -2518,8 +2521,8 @@
      "payment_method_options": null,
      "payment_method_types": null
     },
-    "period_end": 1797893066,
-    "period_start": 1796683466,
+    "period_end": 1799336311,
+    "period_start": 1798126711,
     "post_payment_credit_notes_amount": 0,
     "pre_payment_credit_notes_amount": 0,
     "receipt_number": null,
@@ -2530,9 +2533,9 @@
     "statement_descriptor": null,
     "status": "paid",
     "status_transitions": {
-     "finalized_at": 1797896666,
+     "finalized_at": 1799339911,
      "marked_uncollectible_at": null,
-     "paid_at": 1797896666,
+     "paid_at": 1799339911,
      "voided_at": null
     },
     "subtotal": 1000,
@@ -2543,7 +2546,7 @@
     "total_excluding_tax": 1000,
     "total_pretax_credit_amounts": [],
     "total_taxes": [],
-    "webhooks_delivered_at": 1797893066
+    "webhooks_delivered_at": 1799336311
    }
   },
   "id": "evt_000000000060",
@@ -2557,13 +2560,13 @@
   "type": "invoice.payment_succeeded"
  },
  {
-  "api_version": "2026-11-18.endive",
-  "created": 1796683502,
+  "api_version": "2026-12-16.endive",
+  "created": 1798126758,
   "data": {
    "object": {
     "amount_paid": 1000,
     "amount_requested": 1000,
-    "created": 1797896666,
+    "created": 1799339911,
     "currency": "usd",
     "id": "inpay_000000000061",
     "invoice": "in_000000000047",
@@ -2577,7 +2580,7 @@
     "status": "paid",
     "status_transitions": {
      "canceled_at": null,
-     "paid_at": 1797896666
+     "paid_at": 1799339911
     }
    }
   },
